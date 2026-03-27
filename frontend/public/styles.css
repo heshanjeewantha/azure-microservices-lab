@@ -1,0 +1,163 @@
+/* Define CSS variables for colors */
+:root {
+  --primary-color: #007bff;
+  --secondary-color: #6c757d;
+  --background-color: #f8f9fa;
+}
+
+/* Set global styles */
+body {
+  font-family: Arial, sans-serif;
+  background-color: var(--background-color);
+  color: #333;
+}
+
+/* Style headings */
+h1, h2, h3 {
+  font-weight: bold;
+  color: var(--primary-color);
+}
+
+/* Style navigation */
+nav ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+nav li {
+  display: inline-block;
+  margin-right: 10px;
+}
+
+nav a {
+  text-decoration: none;
+  color: #333;
+}
+
+nav a:hover {
+  color: var(--primary-color);
+}
+
+/* Style hero section */
+#hero {
+  background-color: #fff;
+  padding: 50px;
+  text-align: center;
+}
+
+#hero h2 {
+  font-size: 32px;
+  margin-bottom: 20px;
+}
+
+#hero p {
+  font-size: 18px;
+  margin-bottom: 30px;
+}
+
+#hero .button {
+  background-color: var(--primary-color);
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#hero .button:hover {
+  background-color: var(--secondary-color);
+}
+
+/* Style features section */
+#features {
+  background-color: #f8f9fa;
+  padding: 50px;
+}
+
+#features h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+#features ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
+
+#features li {
+  margin-bottom: 10px;
+}
+
+/* Style testimonials section */
+#testimonials {
+  background-color: #fff;
+  padding: 50px;
+}
+
+#testimonials h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+.testimonial {
+  border: 1px solid #ddd;
+  padding: 20px;
+  margin-bottom: 20px;
+}
+
+/* Style contact section */
+#contact {
+  background-color: #f8f9fa;
+  padding: 50px;
+}
+
+#contact h2 {
+  font-size: 24px;
+  margin-bottom: 20px;
+}
+
+#contact form {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+#contact label {
+  display: block;
+  margin-bottom: 10px;
+}
+
+#contact input[type="text"],
+#contact input[type="email"],
+#contact textarea {
+  display: block;
+  width: 100%;
+  padding: 10px;
+  margin-bottom: 20px;
+  border: none;
+  border-radius: 5px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+#contact input[type="submit"] {
+  background-color: var(--primary-color);
+  color: #fff;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+}
+
+#contact input[type="submit"]:hover {
+  background-color: var(--secondary-color);
+}
+
+/* Style footer */
+footer {
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 20px;
+}
+

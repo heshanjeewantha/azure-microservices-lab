@@ -4,7 +4,7 @@ function App() {
   const [message, setMessage] = useState("Loading...");
 
   useEffect(() => {
-    const apiUrl = process.env.REACT_APP_API_URL || "http://localhost:3000";
+    const apiUrl = "https://gateway.yellowground-c9990da8.eastasia.azurecontainerapps.io";
 
     fetch(`${apiUrl}/api/message`)
       .then((res) => res.json())
